@@ -1,0 +1,59 @@
+.DS_Store
+
+# ==========================================
+# Environments (Virtual Environments)
+# ==========================================
+.venv/
+venv/
+ENV/
+env/
+pyvenv.cfg
+.python-version
+
+# ==========================================
+# Byte-compiled / optimized / DLL files
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ==========================================
+# Distribution / Packaging
+# ==========================================
+dist/
+build/
+*.egg-info/
+*.egg
+eggs/
+.eggs/
+wheels/
+share/python-wheels/
+
+# ==========================================
+# Configuration & Secret files
+# ==========================================
+.env
+*.env
+.secrets
+
+# ==========================================
+# Testing & Code Quality
+# ==========================================
+.pytest_cache/
+.tox/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# ==========================================
+# IDEs and Editors
+# ==========================================
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
